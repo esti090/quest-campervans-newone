@@ -1,0 +1,203 @@
+/* ======================================
+   RESET
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f7f6f3;
+    color:#222;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+:root{
+
+    --primary:#2F7D68;
+    --primary-dark:#255f4f;
+
+    --background:#f7f6f3;
+    --white:#ffffff;
+
+    --text:#222;
+    --gray:#777;
+
+    --radius:16px;
+
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+section{
+
+    width:min(1200px,90%);
+    margin:auto;
+    padding:80px 0;
+
+}
+
+h1{
+
+    font-size:3rem;
+
+}
+
+h2{
+
+    font-size:2rem;
+    margin-bottom:20px;
+
+}
+
+p{
+
+    color:var(--gray);
+    line-height:1.6;
+
+}
+
+button{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:var(--primary-dark);
+
+}
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 5%;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+}
+
+.hero{
+
+    text-align:center;
+
+    padding:120px 20px;
+
+}
+
+.hero h2{
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    margin-bottom:40px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+#campersContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+input,
+select{
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+footer{
+
+    text-align:center;
+
+    padding:40px;
+
+    background:#222;
+
+    color:white;
+
+}

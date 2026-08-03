@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "nombre": "Quest Nomad",
+    "personas": 2,
+    "precioDia": 70,
+    "extras": [
+      "Cocina equipada",
+      "Calefacción",
+      "Ropa de cama"
+    ],
+    "imagen": "assets/images/quest-nomad.jpg",
+    "descripcion": "Una camper compacta y cómoda, ideal para parejas o escapadas de dos personas."
+  },
+  {
+    "id": 2,
+    "nombre": "Quest Horizon",
+    "personas": 4,
+    "precioDia": 95,
+    "extras": [
+      "Cocina equipada",
+      "Ducha interior",
+      "Portabicicletas"
+    ],
+    "imagen": "assets/images/quest-horizon.jpg",
+    "descripcion": "Una camper espaciosa para familias o grupos pequeños que buscan mayor comodidad."
+  },
+  {
+    "id": 3,
+    "nombre": "Quest Explorer",
+    "personas": 4,
+    "precioDia": 110,
+    "extras": [
+      "Cocina equipada",
+      "Calefacción",
+      "Ducha interior",
+      "Panel solar"
+    ],
+    "imagen": "assets/images/quest-explorer.jpg",
+    "descripcion": "Pensada para rutas largas y viajes de aventura con mayor autonomía."
+  },
+  {
+    "id": 4,
+    "nombre": "Quest Family",
+    "personas": 6,
+    "precioDia": 135,
+    "extras": [
+      "Cocina completa",
+      "Ducha interior",
+      "Baño",
+      "Zona de comedor",
+      "Ropa de cama"
+    ],
+    "imagen": "assets/images/quest-family.jpg",
+    "descripcion": "Una camper amplia para familias o grupos de hasta seis personas."
+  },
+  {
+    "id": 5,
+    "nombre": "Quest Ocean",
+    "personas": 2,
+    "precioDia": 85,
+    "extras": [
+      "Cocina equipada",
+      "Ducha exterior",
+      "Tabla de surf",
+      "Nevera"
+    ],
+    "imagen": "assets/images/quest-ocean.jpg",
+    "descripcion": "Una opción pensada para escapadas de costa, surf y viajes junto al mar."
+  },
+  {
+    "id": 6,
+    "nombre": "Quest Adventure",
+    "personas": 4,
+    "precioDia": 125,
+    "extras": [
+      "Cocina equipada",
+      "Calefacción",
+      "Portabicicletas",
+      "Panel solar",
+      "Kit de montaña"
+    ],
+    "imagen": "assets/images/quest-adventure.jpg",
+    "descripcion": "Una camper preparada para rutas de montaña y viajes de aventura."
+  }
+]

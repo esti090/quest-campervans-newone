@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quest Campervans | Simulador de reservas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- SweetAlert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <!-- ==========================
+            HEADER
+    =========================== -->
+
+    <header>
+
+        <div class="logo">
+            <h1>Quest Campervans</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#catalogo">Campers</a></li>
+                <li><a href="#carrito">Reserva</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+
+    <!-- ==========================
+            HERO
+    =========================== -->
+
+    <section class="hero">
+
+        <h2>Descubre tu próxima aventura</h2>
+
+        <p>
+            Simula la reserva de una camper y calcula el precio final
+            según tus necesidades.
+        </p>
+
+        <button id="btnExplorar">
+            Ver campers
+        </button>
+
+    </section>
+
+
+
+    <!-- ==========================
+            FILTROS
+    =========================== -->
+
+    <section class="filtros">
+
+        <h2>Encuentra tu camper ideal</h2>
+
+        <select id="filtroPersonas">
+
+            <option value="0">
+                Nº de personas
+            </option>
+
+            <option value="2">2 personas</option>
+
+            <option value="4">4 personas</option>
+
+            <option value="6">6 personas</option>
+
+        </select>
+
+
+
+        <select id="filtroPrecio">
+
+            <option value="0">
+                Precio máximo
+            </option>
+
+            <option value="80">80 €/día</option>
+
+            <option value="100">100 €/día</option>
+
+            <option value="150">150 €/día</option>
+
+        </select>
+
+
+
+        <button id="btnFiltrar">
+
+            Filtrar
+
+        </button>
+
+    </section>
+
+
+
+    <!-- ==========================
+            CATÁLOGO
+    =========================== -->
+
+    <main id="catalogo">
+
+        <h2>Nuestras campers</h2>
+
+        <div id="campersContainer">
+
+            <!-- JS inserta aquí las tarjetas -->
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ==========================
+            CARRITO
+    =========================== -->
+
+    <section id="carrito">
+
+        <h2>Tu reserva</h2>
+
+        <div id="carritoContainer">
+
+            <p>
+                Todavía no has añadido ninguna camper.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==========================
+        CALCULADORA
+    =========================== -->
+
+    <section class="calculadora">
+
+        <h2>Calcula el precio</h2>
+
+
+
+        <label>
+
+            Días de alquiler
+
+        </label>
+
+        <input
+            type="number"
+            id="dias"
+            min="1"
+            value="1">
+
+
+
+
+        <h3>Extras</h3>
+
+        <label>
+
+            <input
+                type="checkbox"
+                value="25"
+                class="extra">
+
+            Portabicicletas (+25€)
+
+        </label>
+
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                value="40"
+                class="extra">
+
+            Mesa exterior (+40€)
+
+        </label>
+
+
+
+        <label>
+
+            <input
+                type="checkbox"
+                value="15"
+                class="extra">
+
+            GPS (+15€)
+
+        </label>
+
+
+
+        <button id="btnCalcular">
+
+            Calcular precio
+
+        </button>
+
+
+
+        <h3 id="precioFinal">
+
+            Total: 0 €
+
+        </h3>
+
+    </section>
+
+
+
+    <!-- ==========================
+            FORMULARIO
+    =========================== -->
+
+    <section id="formularioReserva">
+
+        <h2>Datos del cliente</h2>
+
+
+
+        <form id="formReserva">
+
+            <input
+                type="text"
+                placeholder="Nombre"
+                required>
+
+
+
+            <input
+                type="email"
+                placeholder="Correo electrónico"
+                required>
+
+
+
+            <input
+                type="tel"
+                placeholder="Teléfono"
+                required>
+
+
+
+            <button type="submit">
+
+                Confirmar reserva
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+    <!-- ==========================
+            FOOTER
+    =========================== -->
+
+    <footer>
+
+        <p>
+
+            Quest Campervans © 2026
+
+        </p>
+
+    </footer>
+
+
+
+    <!-- JS -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
